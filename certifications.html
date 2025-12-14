@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certifications | Arshati More</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(90deg, #6f2aa0, #3e0467);
+            color: #fff;
+        }
+
+        nav {
+            padding: 20px 70px;
+            background: rgba(0,0,0,0.35);
+            backdrop-filter: blur(14px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #cae664, #8bf6cd);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 50px;
+            color: #ffe8ff;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .cert-card {
+            background: rgba(0,0,0,0.55);
+            border-radius: 18px;
+            padding: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+            transition: 0.3s ease;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px rgba(255,255,255,0.25);
+        }
+
+        .cert-card img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .cert-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+            color: #8bf6cd;
+        }
+
+        .cert-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #e6e6e6;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 26px;
+            border-radius: 12px;
+            background: linear-gradient(90deg, #bb46e7, #e829a6);
+            color: white;
+            box-shadow: 0 0 10px rgba(255,255,255,0.5);
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            box-shadow: 0 0 25px white;
+            transform: translateY(-3px);
+        }
+
+        .center {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Arshati More</h1>
+    <a href="index.html">← Back to Home</a>
+</nav>
+
+<div class="container">
+    <h2>Certifications</h2>
+
+    <div class="cert-grid">
+
+        <!-- Django Certificate -->
+        <div class="cert-card">
+            <img src="web.png" alt="Django Certification">
+            <h3>Django Web Development</h3>
+            <p>
+                This certification covers backend web development using Django.
+                It includes building dynamic web applications, working with models,
+                views, templates, authentication, and database integration.
+                The course strengthened my understanding of scalable backend
+                development and REST-based architecture.
+            </p>
+        </div>
+
+        <!-- Cybersecurity Certificate -->
+        <div class="cert-card">
+            <img src="cyber.jpg" alt="Cybersecurity Certification">
+            <h3>Cybersecurity Fundamentals</h3>
+            <p>
+                This certification focuses on core cybersecurity concepts such as
+                network security, threat analysis, risk management, encryption,
+                and secure system design. It enhanced my awareness of secure coding
+                practices and protecting web applications from common vulnerabilities.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="center">
+        <a href="index.html" class="back-btn">Home</a>
+    </div>
+</div>
+
+</body>
+</html>

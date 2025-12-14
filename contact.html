@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Arshati More</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+        }
+
+        /* NAVBAR */
+        nav {
+            padding: 20px 70px;
+            background: rgba(0,0,0,0.35);
+            backdrop-filter: blur(14px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #2ff15c, #42f0b3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.6rem;
+            margin-bottom: 40px;
+            color: #ffe8ff;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        /* FORM */
+        form {
+            background: #0b1d26;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+        }
+
+        textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border-radius: 12px;
+            border: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(255,255,255,0.5);
+            transition: 0.3s;
+        }
+
+        button:hover {
+            box-shadow: 0 0 25px white;
+            transform: translateY(-3px);
+        }
+
+        /* SUCCESS MESSAGE */
+        .success-message {
+            display: none;
+            margin-top: 20px;
+            padding: 14px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #8bf6cd;
+            border-radius: 12px;
+
+            background: linear-gradient(
+                90deg,
+                rgba(139, 246, 205, 0.2),
+                rgba(187, 70, 231, 0.2)
+            );
+
+            box-shadow:
+                0 0 10px rgba(139, 246, 205, 0.7),
+                0 0 25px rgba(187, 70, 231, 0.6);
+
+            animation: glowPulse 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes glowPulse {
+            from {
+                box-shadow:
+                    0 0 10px rgba(139, 246, 205, 0.5),
+                    0 0 20px rgba(187, 70, 231, 0.4);
+            }
+            to {
+                box-shadow:
+                    0 0 20px rgba(139, 246, 205, 0.9),
+                    0 0 40px rgba(187, 70, 231, 0.8);
+            }
+        }
+
+        /* CONTACT INFO */
+        .contact-info {
+            background: #0b1d26;
+
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+        }
+
+        .info-item i {
+            font-size: 1.4rem;
+            color: #8bf6cd;
+            margin-right: 12px;
+        }
+
+        .info-item span {
+            font-size: 1.1rem;
+        }
+
+        .center {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .back-btn {
+            padding: 12px 26px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            background: linear-gradient(90deg, #bb46e7, #e829a6);
+            color: white;
+            box-shadow: 0 0 10px rgba(255,255,255,0.5);
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            box-shadow: 0 0 25px white;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                padding: 15px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Arshati More</h1>
+    <a href="index.html">← Back to Home</a>
+</nav>
+
+<div class="container">
+    <h2>Contact Me</h2>
+
+    <div class="contact-wrapper">
+
+        <!-- CONTACT FORM -->
+        <div>
+            <form id="contactForm" action="https://formspree.io/f/meoydawy" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <p id="successMsg" class="success-message">
+                ✅ Message sent successfully! I’ll get back to you soon.
+            </p>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <span><strong>Phone:</strong> +91 9930930351</span>
+            </div>
+
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span><strong>Email:</strong> arshati56@gmail.com</span>
+            </div>
+
+            <div class="info-item">
+                <i class="fas fa-location-dot"></i>
+                <span><strong>Location:</strong> India</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="center">
+        <a href="index.html" class="back-btn">Back to Portfolio</a>
+    </div>
+</div>
+
+<script>
+const form = document.getElementById("contactForm");
+const successMsg = document.getElementById("successMsg");
+
+form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+
+    try {
+        const response = await fetch(form.action, {
+            method: form.method,
+            body: formData,
+            headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+            successMsg.style.display = "block";
+            form.reset();
+
+            setTimeout(() => {
+                successMsg.style.display = "none";
+            }, 6000);
+        } else {
+            alert("❌ Something went wrong. Please try again.");
+        }
+    } catch {
+        alert("❌ Network error. Please try again.");
+    }
+});
+</script>
+
+</body>
+</html>
